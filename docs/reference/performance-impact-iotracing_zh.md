@@ -4,6 +4,8 @@ type: docs
 author: Tonghao Zhang @hao022
 date: 2026-12-13
 weight: 7
+aliases:
+  - iotracing-performance-impact/
 ---
 
 报告时间　2026-12-13 06:59:11 EST
@@ -100,8 +102,9 @@ wait "$tracer_pid"
 
 ### 性能对比图
 
-![Effect of Observation on fio I/O Performance by Block Size, Job Count, Queue Depth per Job](https://huatuo.tech/img/docs/2026-12-13-iotracing-fio-benchmark-performance.svg)
-
+- [按 I/O 块大小对比（PNG）](https://huatuo.tech/img/docs/2026-12-13-iotracing-fio-benchmark-block-size.png)
+- [按并发 job 数对比（PNG）](https://huatuo.tech/img/docs/2026-12-13-iotracing-fio-benchmark-job-count.png)
+- [按每个 job 的队列深度对比（PNG）](https://huatuo.tech/img/docs/2026-12-13-iotracing-fio-benchmark-queue-depth-per-job.png)
 
 ### 吞吐影响总表
 
